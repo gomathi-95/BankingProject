@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-07T13:50:59 IST" name="Suite" finished-at="2025-10-07T13:54:30 IST" duration-ms="211329">
+    <groups>
+    </groups>
+    <test started-at="2025-10-07T13:50:59 IST" name="Test" finished-at="2025-10-07T13:54:30 IST" duration-ms="211329">
+      <class name="testclasses.FundTransfer">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testclasses.FundTransfer@1a75e76a]" started-at="2025-10-07T13:53:20 IST" name="setUp" finished-at="2025-10-07T13:53:48 IST" duration-ms="27309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginValidation()[pri:2, instance:testclasses.FundTransfer@1a75e76a]" started-at="2025-10-07T13:53:48 IST" name="loginValidation" finished-at="2025-10-07T13:53:56 IST" duration-ms="8015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginValidation -->
+        <test-method signature="FundTransferTest()[pri:3, instance:testclasses.FundTransfer@1a75e76a]" started-at="2025-10-07T13:53:56 IST" name="FundTransferTest" finished-at="2025-10-07T13:54:00 IST" duration-ms="3735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FundTransferTest -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testclasses.FundTransfer@1a75e76a]" started-at="2025-10-07T13:54:00 IST" name="quit" finished-at="2025-10-07T13:54:06 IST" duration-ms="6026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testclasses.FundTransfer -->
+      <class name="testclasses.BillPay">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testclasses.BillPay@5524cca1]" started-at="2025-10-07T13:54:06 IST" name="setUp" finished-at="2025-10-07T13:54:22 IST" duration-ms="16153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginValidation()[pri:4, instance:testclasses.BillPay@5524cca1]" started-at="2025-10-07T13:54:22 IST" name="loginValidation" finished-at="2025-10-07T13:54:23 IST" duration-ms="1335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginValidation -->
+        <test-method signature="BillPayValidation()[pri:5, instance:testclasses.BillPay@5524cca1]" started-at="2025-10-07T13:54:23 IST" name="BillPayValidation" finished-at="2025-10-07T13:54:26 IST" duration-ms="3212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BillPayValidation -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testclasses.BillPay@5524cca1]" started-at="2025-10-07T13:54:26 IST" name="quit" finished-at="2025-10-07T13:54:30 IST" duration-ms="3851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testclasses.BillPay -->
+      <class name="testclasses.Registration">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testclasses.Registration@645aa696]" started-at="2025-10-07T13:50:59 IST" name="setUp" finished-at="2025-10-07T13:52:41 IST" duration-ms="102170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="registerValidation()[pri:1, instance:testclasses.Registration@645aa696]" started-at="2025-10-07T13:52:41 IST" name="registerValidation" finished-at="2025-10-07T13:53:13 IST" duration-ms="32034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerValidation -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testclasses.Registration@645aa696]" started-at="2025-10-07T13:53:13 IST" name="quit" finished-at="2025-10-07T13:53:20 IST" duration-ms="7159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testclasses.Registration -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
